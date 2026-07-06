@@ -1,0 +1,210 @@
+/* Configurações Gerais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Fundo imitando quadro-negro/lousa escolar verde */
+    background-color: #2b4c3f;
+    background-image: radial-gradient(#355e4e 15%, transparent 20%),
+                      radial-gradient(#233e33 15%, transparent 20%);
+    background-size: 15px 15px;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Cabeçalho do Mural */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    border-bottom: 3px dashed rgba(255, 255, 255, 0.3);
+}
+
+.titulo-mural {
+    font-family: 'Caveat', cursive;
+    font-size: 3.5rem;
+    color: #f7df1e; /* Amarelo giz */
+    text-shadow: 2px 2px 0px #000;
+    letter-spacing: 2px;
+}
+
+.subtitulo-mural {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Grid do Mural */
+.mural-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+/* Cards Temáticos (Estilo Polaroid / Ficha) */
+.card-estudante {
+    background-color: #fffaf0; /* Cor de papel antigo/marfim */
+    color: #333333;
+    padding: 25px 20px;
+    border-radius: 4px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+/* Efeito de rotação alternada para parecer um mural real de recados */
+.card-estudante:nth-child(even) {
+    transform: rotate(-2deg);
+}
+.card-estudante:nth-child(odd) {
+    transform: rotate(2deg);
+}
+.card-estudante:hover {
+    transform: scale(1.05) rotate(0deg);
+    z-index: 10;
+}
+
+/* Fita Adesiva / Washi Tape segurando o card */
+.fita-adesiva {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 30px;
+    background-color: rgba(243, 156, 18, 0.7); /* Laranja translúcido */
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+    border-left: 2px dashed rgba(0,0,0,0.1);
+    border-right: 2px dashed rgba(0,0,0,0.1);
+}
+
+/* Avatar Escolar */
+.avatar-escolar {
+    width: 60px;
+    height: 60px;
+    background-color: #e2e8f0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    font-size: 1.8rem;
+    border: 2px dashed #a0aec0;
+}
+
+/* Informações do Aluno */
+.nome-aluno {
+    font-family: 'Caveat', cursive;
+    font-size: 2rem;
+    text-align: center;
+    color: #1a365d;
+    margin-bottom: 10px;
+}
+
+.email-aluno {
+    font-size: 0.85rem;
+    color: #718096;
+    text-align: center;
+    word-break: break-all;
+    margin-bottom: 8px;
+}
+
+.curso-aluno {
+    font-size: 0.9rem;
+    color: #4a5568;
+    border-bottom: 1px dashed #cbd5e0;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+/* Seção de Interesses */
+.interesses-container h3 {
+    font-size: 0.9rem;
+    color: #2d3748;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.tags-interesses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* Etiquetas/Tags de interesses estilo marca-texto ou adesivo */
+.tag {
+    background-color: #e2f0d9;
+    color: #38a169;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid #c6f6d5;
+}
+
+/* Variação de cores das tags de acordo com o card */
+.card-cor-1 .tag { background-color: #feebc8; color: #dd6b20; border-color: #fbd38d; }
+.card-cor-2 .tag { background-color: #ebf8ff; color: #3182ce; border-color: #bee3f8; }
+.card-cor-3 .tag { background-color: #faf5ff; color: #805ad5; border-color: #e9d8fd; }
+
+/* Estados de Carregamento e Erro */
+.carregando {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #cbd5e0;
+}
+
+.mensagem-erro {
+    grid-column: 1 / -1;
+    background-color: #fff5f5;
+    color: #c53030;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 6px solid #e53e3e;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.mensagem-erro h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.codigo-ajuda {
+    display: inline-block;
+    background-color: #2d3748;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin-top: 15px;
+    font-family: monospace;
+}
+.moldura-foto {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 15px auto;
+    border: 4px solid #ffffff;
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+    overflow: hidden;
+    background-color: #e2e8f0;
+}
+
+.foto-aluno {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

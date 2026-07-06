@@ -1,0 +1,92 @@
+{
+  "alunos": [
+    {
+      "id": 1,
+      "nomeSobrenome": "Lucas Almeida",
+      "email": "lucas.almeida@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Programação de Jogos", "Animes", "Hardware"],
+      "foto": "https://i.pravatar.cc/300?img=11"
+    },
+    {
+      "id": 2,
+      "nomeSobrenome": "Beatriz Costa",
+      "email": "beatriz.costa@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["UX/UI Design", "Fotografia", "K-pop"],
+      "foto": "https://i.pravatar.cc/300?img=5"
+    },
+    {
+      "id": 3,
+      "nomeSobrenome": "Rafael Mendes",
+      "email": "rafael.mendes@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Cibersegurança", "Skate", "Xadrez"],
+      "foto": "https://i.pravatar.cc/300?img=12"
+    },
+    {
+      "id": 4,
+      "nomeSobrenome": "Camila Rocha",
+      "email": "camila.rocha@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Inteligência Artificial", "Séries", "Astronomia"],
+      "foto": "https://i.pravatar.cc/300?img=16"
+    },
+    {
+      "id": 5,
+      "nomeSobrenome": "Thiago Martins",
+      "email": "thiago.martins@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Desenvolvimento Mobile", "Futebol", "Música Eletrônica"],
+      "foto": "https://i.pravatar.cc/300?img=14"
+    },
+    {
+      "id": 6,
+      "nomeSobrenome": "Juliana Silva",
+      "email": "juliana.silva@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Banco de Dados", "Leitura", "Empreendedorismo"],
+      "foto": "https://i.pravatar.cc/300?img=26"
+    },
+    {
+      "id": 7,
+      "nomeSobrenome": "Marcos Vinícius",
+      "email": "marcos.vinicius@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Redes de Computadores", "Vôlei", "Eletrônica"],
+      "foto": "https://i.pravatar.cc/300?img=18"
+    },
+    {
+      "id": 8,
+      "nomeSobrenome": "Letícia Carvalho",
+      "email": "leticia.carvalho@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Front-end", "Desenho", "Cultura Geek"],
+      "foto": "https://i.pravatar.cc/300?img=20"
+    },
+    {
+      "id": 9,
+      "nomeSobrenome": "Gabriel Souza",
+      "email": "gabriel.souza@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Back-end", "Basquete", "Criptomoedas"],
+      "foto": "https://i.pravatar.cc/300?img=33"
+    },
+    {
+      "id": 10,
+      "nomeSobrenome": "Mariana Lima",
+      "email": "mariana.lima@estudante.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Internet das Coisas (IoT)", "Meio Ambiente", "Voluntariado"],
+      "foto": "https://i.pravatar.cc/300?img=43"
+    },
+    {
+      "id": 11,
+      "nomeSobrenome": "Jefferson Gurguri",
+      "email": "jefferson.gurguri@professor.ifce.edu.br",
+      "curso": "Informática PARA Internet (Integrado)",
+      "interesses": ["Internet das Coisas (IoT)", "Meio Ambiente", "Voluntariado"],
+      "foto": "https://avatars.githubusercontent.com/u/7770219?v=4"
+    }
+  ]
+}
